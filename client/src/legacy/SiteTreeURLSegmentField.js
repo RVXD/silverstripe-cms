@@ -34,7 +34,7 @@ $.entwine('ss', function($) {
 			}
 
 			// Transfer current value to holder
-			this.find('.URL-link').attr('href', encodeURI(url + field.data('suffix'))).text(previewUrl);
+      this.find(".URL-link").attr("href", encodeURI(url + (field.data('suffix')?field.data('suffix'):''))).text(previewUrl);
 		},
 
 		/**
